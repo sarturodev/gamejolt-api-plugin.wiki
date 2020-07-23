@@ -1,4 +1,3 @@
-# Configuration
 This page describes all the variables and functions that you can use to set up the GameJolt API in your game.
 
 ## Variables:
