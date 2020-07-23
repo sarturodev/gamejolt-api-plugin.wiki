@@ -11,3 +11,15 @@ By installing the Plugin you will be able to use the global scene called **GameJ
 * **Trophies**
 * **Custom API requests**
 * **Handling multiple API requests**
+
+## Calling the GameJoltAPI's functions
+Once the plugin has successfully installed, you can get its variables and functions by using the following syntax:
+
+``` GDscript
+#Using a GameJoltAPI variable:
+var my_var = GameJoltAPI.var_name
+
+#Calling a GameJoltAPI function: 
+  GameJoltAPI.function_name()
+```
+For more information about how to install the Plugin, check the [Get Started](https://github.com/sarturodev/gamejolt-api-plugin#instalation) section.
