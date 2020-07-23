@@ -1,13 +1,13 @@
 # Documentation - Home
 
-Welcome to the GameJoltAPI Plugin V 1.0 documentation. 
+Welcome to the **GameJoltAPI Plugin V 1.0** documentation. 
 
 This Plugin for Godot 3.2 allows you to integrate your game with the GameJolt API. 
 
 By installing the Plugin you will be able to use the global scene called GameJoltAPI. The GamejoltAPI's functions can be grouped as follows:
 
-* Configuration
-* Scores
-* Trophies
-* Custom API requests
-* Handling multiple API requests
+* **Configuration**
+* **Scores**
+* **Trophies**
+* **Custom API requests**
+* **Handling multiple API requests**
