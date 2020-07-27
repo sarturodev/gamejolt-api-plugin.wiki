@@ -15,8 +15,26 @@ To add the score to a Game Jolt user, it is necessary to enter the parameters: "
 * **'extra_data': String** (optional) Store extra data as a string.
 * **'table_id': String** Store extra data as a string.
 
-### _Signal data_:
-*  **_on_api_request(data: Array)**: Returns an empty array.
-*  **_on_api_failed(error: String)**: Returns an error message.
+### _Options:_
+* **'ssl': bool** (optional) If SSL is enabled (set to true),API requests are made by using the HTTPS protocol. (Enabled by default).
+
+### _Signal Output_:
+*  **_on_api_request(data: Array)** Returns an empty array.
+*  **_on_api_failed(error: String)** Returns an error message.
+
+## get_rank(params: Dictionary, options: Dictionary) -> GameJoltAPIRequest
+Returns the rank (position) of a particular score on a Score Table (table ID).
+
+### _Parameters:_
+* **'sort': int** This is a numerical sorting value that is represented by a rank on the score table.
+* **'table_id': String** Store extra data as a string.
+
+### _Options:_
+* **'ssl': bool** (optional) If SSL is enabled (set to true),API requests are made by using the HTTPS protocol. (Enabled by default).
+
+### _Signal Output_:
+* **_on_api_request(data: Array)** Return an array element with the following Dictionary:
+* + **"rank": int** The rank of the score in the Score Table (Table ID).
+-  **_on_api_failed(error: String)** Returns an error message.
 
 
