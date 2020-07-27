@@ -65,5 +65,18 @@ To retrieve the score of a Game Jolt user, it is necessary to enter the paramete
 * + **"stored_timestamp": int** Returns the timestamp (in seconds) of when the score was logged by the user. Example: 1502471604
 * **_on_api_failed(error: String)** Returns an error message.
 
+## tables(options: Dictionary) -> GameJoltAPIRequest
+Returns a list of score tables for a game.
+
+### _Options:_
+* **'ssl': bool** (optional) If SSL is enabled (set to true),API requests are made by using the HTTPS protocol. (Enabled by default).
+
+### _Signal Output_:
+* **_on_api_request(data: Array)** Return an array of several elements, each one with the following Dictionary:
+* + **"id": int** The ID of the score table.
+* + **"name": string** The developer-defined name of the score table.
+* + **"description": String** The developer-defined description of the score table.
+* + **"primary": bool** Whether or not this is the default score table. **Scores are submitted to the primary table by default.**
+* **_on_api_failed(error: String)** Returns an error message.
 
 
