@@ -76,7 +76,7 @@ Returns a list of score tables for a game.
 * + **"id": int** The ID of the score table.
 * + **"name": string** The developer-defined name of the score table.
 * + **"description": String** The developer-defined description of the score table.
-* + **"primary": int** Whether or not this is the default score table. Default table = 1. Other tables = 0. **Scores are submitted to the primary table by default.**
+* + **"primary": int** Whether or not this is the default score table. Primary table = 1. Other tables = 0. **Scores are submitted to the primary table by default.**
 * **_on_api_failed(error: String)** Returns an error message.
 
 
