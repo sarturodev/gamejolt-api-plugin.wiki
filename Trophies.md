@@ -1,0 +1,1 @@
+The following functions allow you to implement the [*Trophy*](https://gamejolt.com/game-api/doc/trophies) feature in your games.
