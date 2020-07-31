@@ -20,5 +20,4 @@ Returns one trophy or multiple trophies, depending on the parameters passed in.
   * **"title": String** The title of the trophy on the site.
   * **"description": String** The trophy description text.
   * **"dificulty": String**  **Bronze**, **Silver**, **Gold**, or **Platinum**. 
- 
 *  **api_request_failed(error: String)** Returns an error message.
