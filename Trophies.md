@@ -1,16 +1,24 @@
-The following functions allow you to implement the [*Trophy*](https://gamejolt.com/game-api/doc/trophies) feature in your games.
+The following functions allow you to implement the [**Trophy**](https://gamejolt.com/game-api/doc/trophies) feature in your games.
 
 # Functions
 
 ## fetch_trophy(params: Dictionary, options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
 Returns one trophy or multiple trophies, depending on the parameters passed in.
 
-To retrieve the trophies of a Game Jolt user, it is necessary to enter the parameters: "username" and "user_token". 
-
 ### _Parameters:_
-* **'username': String** (optional) The player's username.
-* **'user_token': String** (optional)  The player's game_token.
-* **'achieved': bool** (opcional) Set `true` to return only the achieved trophies for a user.  Set `false` to return only trophies the user hasn't achieved. If you dont introduce this parameter, it will retrieve all trophies. 
-* **'sort': int** This is a numerical sorting value associated with the score. You can introduce the same score value.
-* **'extra_data': String** (optional) Store extra data as a string.
-* **'table_id': String** Store extra data as a string.
+* **'username': String** The player's username.
+* **'user_token': String** The player's game_token.
+* **'achieved': bool** (optional) Set `true` to return only the achieved trophies for a user.  Set `false` to return only trophies the user hasn't achieved. If you dont introduce this parameter, it will retrieve all trophies. 
+* **'trophy_id': int** (optional) If you would like to return just one trophy, you may pass the trophy ID with this parameter. If you do, only that trophy will be returned in the response. You may also pass multiple trophy IDs here if you want to return a subset of all the trophies. You do this as a comma-separated list in the same way you would for retrieving multiple users. Passing a trophy_id will ignore the achieved parameter if it is passed.
+
+### _Options:_
+* **'ssl': bool** (optional) If SSL is enabled (set to true),API requests are made by using the HTTPS protocol. (Enabled by default).
+
+### _Signal Output_:
+*  **api_request_completed(data: Array)** Return an array of several elements, each one with the following Dictionary:
+  * **"id": int** The ID of the trophy.
+  * **"title": String** The title of the trophy on the site.
+  * **"description": String** The trophy description text.
+  * **"dificulty": String**  [**Bronze**], [**Silver**], [**Gold**], or [**Platinum**] 
+ 
+*  **api_request_failed(error: String)** Returns an error message.
