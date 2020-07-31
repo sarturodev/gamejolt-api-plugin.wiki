@@ -34,7 +34,7 @@ Returns the rank (position) of a particular score on a Score Table (table ID).
 
 ### _Signal Output_:
 * **_on_api_request(data: Array)** Return an array element with the following Dictionary:
-* + **"rank": int** The rank of the score in the Score Table (Table ID).
+  * **"rank": int** The rank of the score in the Score Table (Table ID).
 * **_on_api_failed(error: String)** Returns an error message.
 
 ## fetch_score(params: Dictionary, options: Dictionary) -> GameJoltAPIRequest
@@ -56,13 +56,13 @@ To retrieve the score of a Game Jolt user, it is necessary to enter the paramete
 
 ### _Signal Output_:
 * **_on_api_request(data: Array)** Return an array of several elements, each one with the following Dictionary:
-* + **"score": String** The Score (in String value).
-* + **"sort": int** The score's numerical sort value.
-* + **"extra_data": String** Any extra data associated with the score.
-* + **"user": String** If this is a user score, this is the display name for the user.
-* + **"guest": String** If this is a guest score, this is the guest's submitted name.
-* + **"stored": String** Returns when the score was logged by the user. Example: '1 week ago'
-* + **"stored_timestamp": int** Returns the timestamp (in seconds) of when the score was logged by the user. Example: 1502471604
+  * **"score": String** The Score (in String value).
+  * **"sort": int** The score's numerical sort value.
+  * **"extra_data": String** Any extra data associated with the score.
+  * **"user": String** If this is a user score, this is the display name for the user.
+  * **"guest": String** If this is a guest score, this is the guest's submitted name.
+  * **"stored": String** Returns when the score was logged by the user. Example: '1 week ago'
+  * **"stored_timestamp": int** Returns the timestamp (in seconds) of when the score was logged by the user. Example: 1502471604
 * **_on_api_failed(error: String)** Returns an error message.
 
 ## tables(options: Dictionary) -> GameJoltAPIRequest
@@ -73,10 +73,10 @@ Returns a list of score tables for a game.
 
 ### _Signal Output_:
 * **_on_api_request(data: Array)** Return an array of several elements, each one with the following Dictionary:
-* + **"id": int** The ID of the score table.
-* + **"name": string** The developer-defined name of the score table.
-* + **"description": String** The developer-defined description of the score table.
-* + **"primary": int** Whether or not this is the default score table. Primary table = 1. Other tables = 0. **Scores are submitted to the primary table by default.**
+  * **"id": int** The ID of the score table.
+  * **"name": string** The developer-defined name of the score table.
+  * **"description": String** The developer-defined description of the score table.
+  * **"primary": int** Whether or not this is the default score table. Primary table = 1. Other tables = 0. **Scores are submitted to the primary table by default.**
 * **_on_api_failed(error: String)** Returns an error message.
 
 
