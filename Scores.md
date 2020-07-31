@@ -4,7 +4,7 @@ The following functions allow you to implement the [**Score**](https://gamejolt.
 ## add_score(params: Dictionary, options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
 Adds a score for a user or guest. 
 
-To add the score to a Game Jolt user, it is necessary to enter the parameters: "username" and "game_token". 
+To add the score to a Game Jolt user, it is necessary to enter the parameters: "username" and "user_token". 
 
 ### _Parameters:_
 * **'username': String** (optional) The player's username.
