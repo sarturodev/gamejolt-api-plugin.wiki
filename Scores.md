@@ -1,7 +1,7 @@
 The following functions allow you to implement the [**Score**](https://gamejolt.com/game-api/doc/scores) feature in your games.
 # Functions
 
-## add_score(params: Dictionary, options: Dictionary) -> GameJoltAPIRequest
+## add_score(params: Dictionary, options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
 Adds a score for a user or guest. 
 
 To add the score to a Game Jolt user, it is necessary to enter the parameters: "username" and "game_token". 
@@ -22,7 +22,7 @@ To add the score to a Game Jolt user, it is necessary to enter the parameters: "
 *  **api_request_completed(data: Array)** Returns an empty array.
 *  **api_request_failed(error: String)** Returns an error message.
 
-## get_rank(params: Dictionary, options: Dictionary) -> GameJoltAPIRequest
+## get_rank(params: Dictionary, options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
 Returns the rank (position) of a particular score on a Score Table (table ID).
 
 ### _Parameters:_
@@ -37,7 +37,7 @@ Returns the rank (position) of a particular score on a Score Table (table ID).
   * **"rank": int** The rank of the score in the Score Table (Table ID).
 * **api_request_failed(error: String)** Returns an error message.
 
-## fetch_score(params: Dictionary, options: Dictionary) -> GameJoltAPIRequest
+## fetch_score(params: Dictionary, options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
 Returns a list of scores either for a user or globally for a game.
 
 To retrieve the score of a Game Jolt user, it is necessary to enter the parameters: "username" and "user_token". 
