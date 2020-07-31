@@ -40,7 +40,7 @@ Returns the rank (position) of a particular score on a Score Table (table ID).
 ## fetch_score(params: Dictionary, options: Dictionary) -> GameJoltAPIRequest
 Returns a list of scores either for a user or globally for a game.
 
-To retrieve the score of a Game Jolt user, it is necessary to enter the parameters: "username" and "game_token". 
+To retrieve the score of a Game Jolt user, it is necessary to enter the parameters: "username" and "user_token". 
 
 ### _Parameters:_
 * **'limit': int** (optional) The number of scores you'd like to return.
