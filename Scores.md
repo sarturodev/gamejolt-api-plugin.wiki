@@ -65,7 +65,7 @@ To retrieve the score of a Game Jolt user, it is necessary to enter the paramete
   * **"stored_timestamp": int** Returns the timestamp (in seconds) of when the score was logged by the user. Example: 1502471604
 * **api_request_failed(error: String)** Returns an error message.
 
-## tables(options: Dictionary) -> GameJoltAPIRequest
+## tables(options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
 Returns a list of score tables for a game.
 
 ### _Options:_
