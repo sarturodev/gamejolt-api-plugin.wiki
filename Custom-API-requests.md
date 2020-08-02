@@ -26,8 +26,9 @@ The necessary parameters will depend on the service or resource to be requested.
 #Sets data in the data store. Check the official documentation: https://gamejolt.com/game-api/doc/data-store/set
 var set_data_request = GameJoltAPI.create_request("/data-store/set/", {
 "key": "game_engine",
-"value": "godot"
+"data": "godot"
 })
+
 #Connect to the GameJoltAPIRequest signals
 set_data_request.connect("api_request_completed", self, "_on_set_data_request_completed")
 set_data_request.connect("api_request_completed", self, "_on_set_data_request_failed")
