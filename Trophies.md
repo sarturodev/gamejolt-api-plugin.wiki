@@ -15,7 +15,7 @@ Returns one trophy or multiple trophies, depending on the parameters passed in.
 * **'ssl': bool (optional)** If SSL is enabled (set to true), API requests are made by using the HTTPS protocol. (Enabled by default).
 
 ### _Signal Output_:
-* **api_request_completed(data: Array)** Return an array of several elements, each one with the following Dictionary:
+* **api_request_completed(data: Array)** Returns an array of several elements, each one with the following Dictionary:
   * **"id": int** The ID of the trophy.
   * **"title": String** The title of the trophy on the site.
   * **"description": String** The trophy description text.
