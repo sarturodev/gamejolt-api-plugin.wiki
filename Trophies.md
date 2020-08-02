@@ -19,7 +19,23 @@ Returns one trophy or multiple trophies, depending on the parameters passed in.
   * **"id": int** The ID of the trophy.
   * **"title": String** The title of the trophy on the site.
   * **"description": String** The trophy description text.
-  * **"dificulty": String**  Bronze, Silver, Gold, or Platinum.
+  * **"difficulty": String**  Bronze, Silver, Gold, or Platinum.
   * **"image_url": String**  The URL of the trophy's thumbnail image.
-  * **"achieved": bool or String**  Date/time when the trophy was achieved by the player, or `false` if the player hasn't achieved it yet.
+  * **"achieved": bool or String**  Date/time when the trophy was achieved by the user, or `false` if the user hasn't achieved it yet.
 * **api_request_failed(error: String)** Returns an error message.
+
+## add_achieved(params: Dictionary, options: Dictionary) -> [GameJoltAPIRequest](https://github.com/sarturodev/gamejolt-api-plugin/wiki/GameJoltAPIRequest)
+Sets a trophy as achieved for a particular user.
+
+### _Parameters:_
+* **'username': String** The player's username.
+* **'user_token': String** The player's game_token.
+* **'trophy_id': int** The ID of the trophy to add for the user.
+
+### _Options:_
+* **'ssl': bool (optional)** If SSL is enabled (set to true), API requests are made by using the HTTPS protocol. (Enabled by default).
+
+### _Signal Output_:
+* **api_request_completed(data: Array)** Returns an empty array.
+* **api_request_failed(error: String)** Returns an error message.
+
