@@ -24,7 +24,7 @@ The necessary parameters will depend on the service or resource to be requested.
 
 ```GDscript
 #Sets data in the data store. Check the official documentation: https://gamejolt.com/game-api/doc/data-store/set
-var set_data_request = GameJoltAPI.create_request("/data-store/set/"{
+var set_data_request = GameJoltAPI.create_request("/data-store/set/", {
 "key": "game_engine",
 "value": "godot"
 })
