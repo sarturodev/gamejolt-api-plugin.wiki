@@ -20,4 +20,26 @@ The necessary parameters will depend on the service or resource to be requested.
   * **[data]: Array** The name of [data] will depend on the GameJolt API response. Depending on the API response it may contain an empty array, or contain more than one Dictionary element.
 * **api_request_failed(error: String)** Returns an error message.
 
-##Example
+## Example
+
+```GDscript
+#Sets data in the data store. Check the official documentation: https://gamejolt.com/game-api/doc/data-store/set
+var set_data_request = GameJoltAPI.create_request("/data-store/set/"{
+"key": "game_engine",
+"value": "godot"
+})
+#Connect to the GameJoltAPIRequest signals
+set_data_request.connect("api_request_completed", self, "_on_set_data_request_completed")
+set_data_request.connect("api_request_completed", self, "_on_set_data_request_failed")
+
+#Handle the signals
+func _on_set_data_request_completed(data: Array):
+  #The server sent back an array containing the following element:[{'success':true}]
+ pass
+
+func _on_fetch_trophies_failed(error: String):
+  #If an error occurs this function will be called
+ pass
+
+```
+
