@@ -10,7 +10,7 @@ To add the score to a Game Jolt user, it is necessary to enter the parameters: "
 * **'username': String (optional)** The player's username.
 * **'user_token': String (optional)**  The player's game_token.
 * **'guest': String (optional)**  The guest's name.
-* **'score': int** The guest's name.
+* **'score': String** This is a string value associated with the score.
 * **'sort': int** This is a numerical sorting value associated with the score. You can introduce the same score value.
 * **'extra_data': String (optional)** Store extra data as a string.
 * **'table_id': String** Store extra data as a string.
