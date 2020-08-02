@@ -15,7 +15,7 @@ The necessary parameters will depend on the service or resource to be requested.
 * **'ssl': bool (optional)** If SSL is enabled (set to `true`), API requests are made by using the HTTPS protocol. (Enabled by default).
 
 ### _Signal Output_:
-* **api_request_completed(data: Array)** Returns an array which include the following dictionary:
+* **api_request_completed(data: Array)** Returns an array which include the following Dictionary element:
   * **success: bool** It will return `true` if the response is received and processed successfully.
   * **[data]: Array** The name of [data] will depend on the GameJolt API response. Depending on the API response it may contain an empty array, or contain more than one Dictionary element.
 * **api_request_failed(error: String)** Returns an error message.
