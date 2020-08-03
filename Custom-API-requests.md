@@ -17,7 +17,7 @@ The necessary parameters will depend on the service or resource to be requested.
 ### _Signal Output_:
 * **api_request_completed(data: Array)** Returns an array which include the following Dictionary element:
   * **success: bool** It will return `true` if the response is received and processed successfully.
-  * **[data]: Array** The name of [data] and its existence will depend on the GameJolt API response. Depending on the API response it may contain an empty array, or contain more than one Dictionary element.
+  * **[data]: Array** The name of [data] and its existence will depend on the GameJolt API response. Depending on the API response it may contain an empty array, or contain an array with more than one Dictionary element.
 * **api_request_failed(error: String)** Returns an error message.
 
 ## Example
