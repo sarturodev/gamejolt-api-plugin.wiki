@@ -12,7 +12,7 @@ Contains the requests ([GameJoltAPIRequest](https://github.com/sarturodev/gamejo
 Node that contains the functions **resolve_action** and **reject_action**.
 
 ### _resolve_action(response:Array):_
-Function to be called when all the Game Jolt API requests have been successfully processed. It will contain as parameter the responses given by the API Server, each element of the array will contain the answer to the request made in the same order.
+Function to be called when all the Game Jolt API requests have been successfully processed. It will contain as parameter the responses given by the API Server, **each element of the array will contain the answer to the request made in the same order**.
 
 ### _Signal Output_:
 * **api_request_completed(data: Array)** Returns an array which include the following Dictionary element:
