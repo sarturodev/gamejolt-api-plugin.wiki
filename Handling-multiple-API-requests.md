@@ -15,5 +15,6 @@ Node that contains the functions **resolve_action** and **reject_action**.
 Function to be called when all the Game Jolt API requests have been successfully processed. It will contain as parameter the responses given by the API Server, **each element of the array will contain the response to the API request made in the same order as the `requests` array**.
 
 ### _reject_action(error:String) (optional):_
+Function to be called if one of the requests fails. If this happens, the **resolve_action** function will never be called. It will contain as parameter the error message of the failed request.
 
 ## Example
