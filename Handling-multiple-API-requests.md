@@ -18,3 +18,35 @@ Function to be called when all the Game Jolt API requests have been successfully
 Function to be called if one of the requests fails. If this happens, the **resolve_action** function will never be called. It will contain as parameter the error message of the failed request.
 
 ## Example
+
+```GDscript
+func _ready():
+  #create request 1 (e.g adding a score)
+  var add_score_request = GameJoltAPI.add_score({
+    "username": GameJoltAPI.username,
+    "user_token": GameJoltAPI.user_token,
+    "score": "10",
+    "sort": 10
+  })
+  #create request 2 (e.g getting the max score)
+  var get_score_request = GameJoltAPI.fetch_score({
+    "limit": 1
+  })
+  #Handle the requests
+  GameJoltAPI.handle_requests(
+    [add_score_request, get_score_request],
+    self,
+    "_on_requests_completed",
+    "_on_requests_failed"
+  )
+
+func _on_requests_completed(responses:Array):
+  #If all the requests are successfully completed, in this example it will return the following array:
+  # [[], [{'extra_data': '','guest':'', 'score': '30','sort':30, 'stored': '1 week ago', 'stored_timestamp': 1595295176, 'user': 'gamejolt_username', 'user_id': '101010101' }]]
+  pass
+
+func _on_requests_failed(error:String):
+  #If one of the requests failed, then this function will be called
+  pass
+
+```
